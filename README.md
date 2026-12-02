@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0057-insert-interval) |
+| [0079-word-search](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0006-zigzag-conversion) |
 | [0032-longest-valid-parentheses](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0079-word-search](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0187-repeated-dna-sequences) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0216-combination-sum-iii) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -599,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0210-course-schedule-ii) |
@@ -696,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0733-flood-fill) |
 | [0909-snakes-and-ladders](https://github.com/AbdulRehan-2806/DSA-Practice/tree/master/0909-snakes-and-ladders) |
