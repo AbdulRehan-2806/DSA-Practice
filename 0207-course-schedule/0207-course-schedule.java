@@ -1,32 +1,30 @@
 class Solution {
-    public boolean canFinish(int numCourses, int[][] prerequisites) {
+    public boolean canFinish(int numCourses, int[][] pre) {
+        int n = pre.length;
+        int[] indegree = new int[numCourses];
         List<List<Integer>> adj = new ArrayList<>();
         for(int i=0;i<numCourses;i++) adj.add(new ArrayList<>());
-        for(int[] arr : prerequisites)
+        for(int[] arr : pre)
         {
+            indegree[arr[0]]++;
             adj.get(arr[1]).add(arr[0]);
         }
-        int[] indegree = new int[numCourses];
-        for(int i=0;i<numCourses;i++)
-        {
-            List<Integer> nbr = adj.get(i);
-            for(int it : nbr) indegree[it]++;
-        }
         Queue<Integer> q = new LinkedList<>();
-        for(int i=0;i<numCourses;i++) if(indegree[i] == 0) q.offer(i);
-        if(q.isEmpty() && numCourses > 0) return false;
-        int cnt = 0;
+        for(int i=0;i<numCourses;i++){
+            if(indegree[i] == 0) q.offer(i);
+        }
+        int idx = 0;
         while(!q.isEmpty())
         {
             int node = q.poll();
-            cnt++;
-            List<Integer> nbr = adj.get(node);
-            for(int it : nbr)
+            idx++;
+            for(int nbr : adj.get(node))
             {
-                indegree[it]--;
-                if(indegree[it] == 0) q.offer(it);
+                indegree[nbr]--;
+                if(indegree[nbr] == 0) q.offer(nbr);
             }
         }
-        return cnt == numCourses;
+        return idx == numCourses;
+
     }
 }
